@@ -1,0 +1,83 @@
+.promo {
+  padding-block: var(--padding-block-size);
+  background: var(--dark);
+  .promo__items {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+    .promo__content {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: start;
+      .promo__greeting {
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 20px;
+        text-transform: uppercase;
+        letter-spacing: 1.4px;
+        color: var(--white);
+        opacity: 60%;
+      }
+      .promo__title {
+        margin-top: 16px;
+        font-weight: 700;
+        font-size: 72px;
+        line-height: 72px;
+        color: var(--white);
+      }
+      .promo__subtitle {
+        margin-top: 16px;
+        font-weight: 400;
+        font-size: 24px;
+        line-height: 32px;
+        font-style: italic;
+        vertical-align: middle;
+        color: var(--purple);
+      }
+      .promo__text {
+        max-width: 464px;
+        margin-top: 26px;
+        font-weight: 400;
+        font-size: 17px;
+        line-height: 28px;
+        color: var(--white);
+        opacity: 70%;
+      }
+      .promo__btns {
+        margin-top: 35px;
+        display: flex;
+        gap: 16px;
+        .promo__btn-1 {
+          padding: 13px 30.8px 13px 30px;
+          background: var(--purple);
+          border-radius: 9999px;
+          border: none;
+          font-weight: 500;
+          font-size: 15px;
+          line-height: 24px;
+          color: var(--white);
+          transition: 0.3s all;
+          &:hover {
+            transform: scale(0.95);
+          }
+        }
+        .promo__btn-2 {
+          padding: 13px 32.75px 13px 32px;
+          background: none;
+          border-radius: 9999px;
+          border: 1px solid #ec4899;
+          font-weight: 500;
+          font-size: 15px;
+          line-height: 24px;
+          color: #ec4899;
+          transition: 0.3s all;
+          &:hover {
+            transform: scale(0.95);
+          }
+        }
+      }
+    }
+  }
+}

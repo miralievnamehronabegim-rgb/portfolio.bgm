@@ -1,0 +1,14 @@
+.footer {
+  .footer__items {
+    background: #16161d;
+    .footer__text {
+      padding-block: 32px;
+      font-size: 13px;
+      line-height: 20px;
+      color: var(--white);
+      opacity: 60%;
+      align-items: center;
+      text-align: center;
+    }
+  }
+}
